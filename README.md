@@ -1,7 +1,7 @@
 - 👋 Hi, I’m @Sachin1299
 - 👀 I’m interested in Coding
-- 🌱 I’m currently learning DevOps
-- 💞️ I’m looking to collaborate on Java Projects
+- 🌱 I’m currently learning AI
+- 💞️ I’m looking to collaborate on Projects
 - 📫 Reach me at Chourasiyasachin12@gmail.com
 
 <!---
